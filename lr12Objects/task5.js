@@ -7,3 +7,4 @@ const users = [
 for (const { name, email, age } of users) {
   console.log(`Ім'я: ${name}, Email: ${email}, Вік: ${age}`);
 }
+// LR12 task5
